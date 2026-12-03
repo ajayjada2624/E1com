@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://e1com.co.in/sitemap.xml
